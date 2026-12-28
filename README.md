@@ -9,16 +9,18 @@
 
 I’m **Chen Yang (杨晨)**. I studied at **Chongqing University** as an undergraduate and stayed on for my master’s.
 
-During my internship at **NIO (蔚来汽车)**, I helped design the overall architecture of a foundation model for pretraining.
+I’m currently interning at **NIO (蔚来汽车)**, where I help design the overall architecture of a foundation model for pretraining.
 
 I’m interested in how **vision-language-action (VLA) models** help robots adapt to changing surroundings, and how **agent harnesses** enable general-purpose agents to use tools and recover from mistakes.
 
 On the systems side, I’m interested in **training and inference infrastructure**, from writing GPU kernels with **CUDA and Triton** to running models on edge devices with limited memory and power.
 
-### Previous Research
+### Selected Research
 
 - **[LWDrive](https://github.com/yachyc/LWDrive)** · [Paper](https://arxiv.org/abs/2606.29879) · [Framework](https://github.com/yachyc/LWDrive/blob/main/assets/lwdrive_framework.png)<br>
   We use a world model to refine a vision-language model’s driving plan one layer at a time.
+- **[ManeuverFlow](https://github.com/wyh-autonomy/maneuverflow)** · [Paper](https://arxiv.org/abs/2610.13409) · [Framework](https://github.com/wyh-autonomy/maneuverflow/blob/main/assets/maneuverflow_overview.png)<br>
+  In this joint project, we generate possible driving trajectories and use predicted future scenes to evaluate and refine them.
 
 ### Current Interests
 
@@ -36,6 +38,9 @@ On the systems side, I’m interested in **training and inference infrastructure
   ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
   ![PyTorch](https://img.shields.io/badge/-PyTorch-333333?style=flat&logo=pytorch)
   ![Transformers](https://img.shields.io/badge/-Transformers-333333?style=flat&logo=huggingface)
+- **Large-scale distributed training** &nbsp;
+  [![verl](https://img.shields.io/badge/-verl-333333?style=flat)](https://github.com/verl-project/verl)
+  [![Megatron-LM](https://img.shields.io/badge/-Megatron--LM-333333?style=flat&logo=nvidia&logoColor=76B900)](https://github.com/NVIDIA/Megatron-LM)
 - **GPU programming** &nbsp;
   ![CUDA](https://img.shields.io/badge/-CUDA-333333?style=flat&logo=nvidia&logoColor=76B900)
   ![Triton](https://img.shields.io/badge/-Triton-333333?style=flat)
@@ -43,3 +48,7 @@ On the systems side, I’m interested in **training and inference infrastructure
   ![Qwen3-VL](https://img.shields.io/badge/-Qwen3--VL-333333?style=flat&logo=qwen)
   ![NAVSIM](https://img.shields.io/badge/-NAVSIM-333333?style=flat)
   &nbsp; World models and trajectory planning
+
+### How I See On-Device AI Evolving
+
+I imagine two identical robots learning to set the table differently in two homes. Companies would keep improving shared skills like grasping and navigation. Each agent would choose its own tools and learn on the device from conversations, user feedback, and trial and error. If agents could also improve how they design and evaluate their own experiments, I’d see that as a step toward **recursive self-improvement (RSI)**.
