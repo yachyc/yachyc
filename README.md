@@ -9,9 +9,11 @@
 
 I’m **Chen Yang (杨晨)**. I studied at **Chongqing University** as an undergraduate and stayed on for my master’s.
 
-I’m interested in how **vision-language-action (VLA) models** can help robots follow instructions even when their surroundings change halfway through a task.
+During my internship at **NIO (蔚来汽车)**, I helped design the overall architecture of a foundation model for pretraining.
 
-I’m also curious about how **agent harnesses** help general-purpose agents use tools and recover from mistakes. On the systems side, I care about efficient **training, inference, and on-device deployment**.
+I’m interested in how **vision-language-action (VLA) models** help robots adapt to changing surroundings, and how **agent harnesses** enable general-purpose agents to use tools and recover from mistakes.
+
+On the systems side, I’m interested in **training and inference infrastructure**, from writing GPU kernels with **CUDA and Triton** to running models on edge devices with limited memory and power.
 
 ### Previous Research
 
@@ -30,8 +32,14 @@ I’m also curious about how **agent harnesses** help general-purpose agents use
 
 ### Tech Stack
 
-- **Tools used in LWDrive** &nbsp;
+- **Model development** &nbsp;
   ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
   ![PyTorch](https://img.shields.io/badge/-PyTorch-333333?style=flat&logo=pytorch)
   ![Transformers](https://img.shields.io/badge/-Transformers-333333?style=flat&logo=huggingface)
+- **GPU programming** &nbsp;
+  ![CUDA](https://img.shields.io/badge/-CUDA-333333?style=flat&logo=nvidia&logoColor=76B900)
+  ![Triton](https://img.shields.io/badge/-Triton-333333?style=flat)
+- **Autonomous driving** &nbsp;
+  ![Qwen3-VL](https://img.shields.io/badge/-Qwen3--VL-333333?style=flat&logo=qwen)
   ![NAVSIM](https://img.shields.io/badge/-NAVSIM-333333?style=flat)
+  &nbsp; World models and trajectory planning
