@@ -17,7 +17,7 @@ On the systems side, I’m interested in **training and inference infrastructure
 
 ### Selected Research
 
-- **[LWDrive](https://github.com/yachyc/LWDrive)** · [Paper](https://arxiv.org/abs/2606.29879) · [Framework](https://github.com/yachyc/LWDrive/blob/main/assets/lwdrive_framework.png)<br>
+- **[LWDrive](https://github.com/yachyc/LWDrive)（AAAI2027）** · [Paper](https://arxiv.org/abs/2606.29879) · [Framework](https://github.com/yachyc/LWDrive/blob/main/assets/lwdrive_framework.png)<br>
   We use a world model to refine a vision-language model’s driving plan one layer at a time.
 - **[ManeuverFlow](https://github.com/wyh-autonomy/maneuverflow)** · [Paper](https://arxiv.org/abs/2610.13409) · [Framework](https://github.com/wyh-autonomy/maneuverflow/blob/main/assets/maneuverflow_overview.png)<br>
   In this joint project, we generate possible driving trajectories and use predicted future scenes to evaluate and refine them.
