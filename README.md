@@ -49,6 +49,6 @@ On the systems side, I’m interested in **training and inference infrastructure
   ![NAVSIM](https://img.shields.io/badge/-NAVSIM-333333?style=flat)
   &nbsp; World models and trajectory planning
 
-### How I See On-Device AI Evolving
+### A Few Thoughts on the Future of AI Agents
 
-I imagine two identical robots learning to set the table differently in two homes. Companies would keep improving shared skills like grasping and navigation. Each agent would choose its own tools and learn on the device from conversations, user feedback, and trial and error. If agents could also improve how they design and evaluate their own experiments, I’d see that as a step toward **recursive self-improvement (RSI)**.
+I imagine that future AI products may evolve in two complementary forms, embodied agents and software agents, both built upon a shared foundation of general-purpose models, agent harnesses, tools, and skills. While companies continue to improve these general capabilities, embodied agents may leverage **personalized data generated through interactions with users and the physical environment** to continually update their memories, acquire new skills, develop tools, and adapt their own agent harnesses through on-device learning and exploration. Software agents may similarly evolve through digital interactions, accumulated experience, and personalized workflows. I find it particularly interesting that two agents sharing the same initial capabilities could gradually develop very different behaviors and expertise. Perhaps, as agents learn to improve their own learning mechanisms, this could be a small step toward **recursive self-improvement (RSI)**.
